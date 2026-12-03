@@ -1,38 +1,25 @@
-# Hi, I'm Thomas Rennie 👋
+# Thomas Rennie
 
-### Scientific Computing | Astrophysics | Python
+**Astrophysics | Scientific Computing | Python**
 
-I'm a researcher and scientific software developer interested in astrophysics, radio astronomy and computational methods.
+Research interests include cosmic microwave background (CMB) foregrounds, Galactic emission, spinning dust and computational astrophysics.
 
-My work focuses on cosmic microwave background (CMB) foregrounds, Galactic emission modelling, spinning dust and computational tools for astrophysical data analysis.
-
----
-
-## 🔬 Research Interests
-
-- Cosmic Microwave Background (CMB) foregrounds
-- Galactic emission and foreground modelling
-- Spinning dust emission
+## Research Interests
+- CMB foreground modelling
+- Galactic and spinning dust emission
 - Radio astronomy
 - Scientific computing and numerical methods
-- Reproducible scientific software
 
-## Featured Projects
-
+## Projects
 - [MAPEXT_I](https://github.com/tjrennie/MAPEXT_I)
+- [mapext](https://github.com/tjrennie/mapext)
 
 ## Technical Interests
+Python · Scientific software · Numerical modelling · Data analysis · Visualisation
 
-- Python
-- Scientific computing
-- Numerical modelling
-- Data analysis and visualisation
-- Computational astrophysics
-
-## Find Me Elsewhere
-
-- 🆔 [ORCID](https://orcid.org/0000-0002-1667-3897)
+## Links
+[ORCID](https://orcid.org/0000-0002-1667-3897)
 
 ---
 
-*Exploring astrophysics through computation, data and open scientific software.*
+*Developing computational tools for astrophysical research.*
