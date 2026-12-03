@@ -1,19 +1,38 @@
-<h1 align="center">Hi there 👋, I'm @tjrennie</h1>
+# Hi, I'm Thomas Rennie 👋
 
-- 👀 I’m interested in **CMB foreground analysis** and **spinning dust emission**.
-- 🔭 I’m currently working on the **Canadian Galactic Emission Mapper (CGEM)** and the **CO Mapping Array Project (COMAP) Galactic Plane Survey (COMAP-GPS)**.
+### Scientific Computing | Astrophysics | Python
 
-<!--
-**tjrennie/tjrennie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a researcher and scientific software developer interested in astrophysics, radio astronomy and computational methods.
 
-Here are some ideas to get you started:
+My work focuses on cosmic microwave background (CMB) foregrounds, Galactic emission modelling, spinning dust and computational tools for astrophysical data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔬 Research Interests
+
+- Cosmic Microwave Background (CMB) foregrounds
+- Galactic emission and foreground modelling
+- Spinning dust emission
+- Radio astronomy
+- Scientific computing and numerical methods
+- Reproducible scientific software
+
+## Featured Projects
+
+- [MAPEXT_I](https://github.com/tjrennie/MAPEXT_I)
+
+## Technical Interests
+
+- Python
+- Scientific computing
+- Numerical modelling
+- Data analysis and visualisation
+- Computational astrophysics
+
+## Find Me Elsewhere
+
+- 🆔 [ORCID](https://orcid.org/0000-0002-1667-3897)
+
+---
+
+*Exploring astrophysics through computation, data and open scientific software.*
